@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Sainath Hiwale
 
-### 🚀 Software Engineer | Android | Backend | Generative AI
+### 🚀 Software Engineer | Android | Backend | Generative AI | Agentic AI | FDE 
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Sainathhiwale&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-**8+ years of software engineering experience** building Android applications, backend services, microservices, and AI-powered solutions.
+**8+ years of software engineering experience** building Android applications, backend services, microservices, AWS, Rabbitmq, and AI-powered solutions.
 
-Currently focused on **Generative AI, AI Agents, MCP, RAG, On-Device AI, and Cloud Architecture.**
+Currently focused on **Generative AI, AI Agents, MCP, RAG, On-Device AI, and Cloud Architecture. FDE**
 
 ---
 
